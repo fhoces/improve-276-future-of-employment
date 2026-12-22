@@ -1,0 +1,5 @@
+variant,denominator,cut_offs,high,medium,low,high_million,medium_million,low_million
+default,the 702 occupations,strict,47.1229,19.6095,33.2676,65.2234,27.1418,46.0462
+not strict,the 702 occupations,not strict,47.3699,18.9064,33.7237,65.5654,26.1686,46.6774
+all employment,all employment,strict,45.5890,18.9712,32.1848,65.2234,27.1418,46.0462
+"all employment, not strict",all employment,not strict,45.8281,18.2910,32.6260,65.5654,26.1686,46.6774

@@ -1,0 +1,4 @@
+model,auc,log_likelihood_per_split,log_likelihood_sum_over_splits,splits_run
+exponentiated quadratic,0.8848,-17.237,-1723.7,100
+rational quadratic,0.8827,-17.297,-1729.7,100
+linear,0.7139,-24.365,-2436.5,100

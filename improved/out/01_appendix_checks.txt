@@ -1,0 +1,6 @@
+rows 702 ranks 1..n True
+distinct SOC codes 702
+labels 1: 37 labels 0: 33
+p>0.7: 316  p=0.7: 4  p=0.3: 4  p<0.3: 237  middle, ends included: 149
+non-decreasing: True
+longest titles: ['Sales representatives, wholesale and manufacturing, except technical and scientific products', 'Separating, filtering, clarifying, precipitating, and still machine setters, operators, and tenders', 'Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic'] empty titles: 0

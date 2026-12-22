@@ -1,0 +1,18 @@
+Tue Dec 22 05:25:35 PST 2026
+17c232ed03099b382ef13338fa350bcb67cbd85fe819b76b2480a1c58a81a3bd  out/choices.tsv
+65bb8a869e9b4ea53fcb42fb750b73083f214c96dee011cfc3b7f70d182f299b  code/01_parse_appendix.py
+de0801b0ff64c4b42d24cdb26407b88a124ec2e51b9b6c267e9ae195ba0bba71  code/02_features.py
+3bfa50b424f3e2aeb56de1f9db5de41f6d6578f298b8033bdc2a3982e3948b47  code/03_shares.py
+81b3d5cbe177546d1c1fdbd46fa94f14d1596972e1a330a68196afcd3bd7918e  code/04_classifier.m
+0770079c23a65fb885c7c3703e63918bbca3cbefa62fc25c39c0b016029d4904  code/common.py
+84c625930e7c2e732f061dea3b7bcd08f536b8b5d1cdd017c0eee4c429857dec  code/targets.tsv
+d662a9d09bc0ac0f6669bdb818ef22899404baf13443c09074d9b2c48d524fc9  out/appendix_a.csv
+58aab808649da091c5576751311744cc8a3788585eb5917a8640e210aad3253b  out/features.csv
+
+Seen before this time: the joins, the employment totals, the counts of occupations and Table 3. Not seen: any share of employment by category, any probability from the classifier.
+
+Changes after this time, none to the settings, the choices or the match rule:
+- code/01_parse_appendix.py: joined letters (such as the "ffi" of "officers") in the titles are written out. Ranks, probabilities, labels and codes unchanged, so out/appendix_a.csv has another checksum.
+- code/04_classifier.m: the linear model of the Table 2 check had a wrong function name and did not run. Corrected.
+- code/05_compare.py, test/second_route.py and run_all.sh were written after the main number.
+- out/choices.tsv, by the second check on 22 December 2026: in the reason of choice 6 the page is 262, not 263; the reason of choice 8 names biologists (19-1020.01) as well. No choice, default or rule changed.

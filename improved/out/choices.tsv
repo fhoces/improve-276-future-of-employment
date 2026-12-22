@@ -1,0 +1,18 @@
+n	step	choice	default	reason	changes_the_main_number
+1	employment	file of 2010 employment by occupation	BLS Employment Projections 2010-20, Table 1.2	its total, 143,068.2 thousand, is the printed 138.44 + 4.628 million (page 263, footnote 20)	yes
+2	employment	hunters and trappers (45-3021), listed but with no employment in Table 1.2	0.6 thousand: the group 45-3000 less its only other occupation	arithmetic on the same table	no
+3	shares	denominator	employment of the 702 occupations	the printed shares 47, 19 and 33 add up to 99; over all employment they could add up to at most 98.3 after rounding each (96.7 percent is covered)	about 1.5 points
+4	shares	cut-offs	above 0.7 and below 0.3, strict	'thresholding at probabilities of 0.7 and 0.3' (page 265); 4 occupations sit at each cut-off as printed	yes, reported
+5	shares	match rule	the high share rounds to 47	the paper prints a rounded number; the 4 percent band (45.12 to 48.88) is reported too	rule
+6	O*NET	release	17.0 (July 2012)	the article counts 903 occupations with data (page 262); 17.0 is the release with exactly 903 (15.0: 854, 15.1: 843, 16.0: 862, 18.0: 923). '2010 version' then names the O*NET-SOC 2010 list of occupations	yes, in the second part
+7	O*NET	several O*NET codes in one occupation	simple mean	article, page 263	-
+8	O*NET	from O*NET codes to the occupations of the employment table	the crosswalk of the BLS for this projection cycle (1 February 2012); hunters and trappers by its first six digits	with it, the occupations with data are the 702 of Appendix A plus transportation security screeners (33-9093), in the employment table and left out by the article, and biologists (19-1020.01), an O*NET code that the crosswalk does not list and that has no employment row of its own: not used	yes, in the second part
+9	O*NET	scale of the variables	0 to 100	the scale of the article's Table 3 (page 267); no standardisation is mentioned	yes, in the second part
+10	O*NET	levels marked Not Relevant	0	seen by comparing with Table 3 before any share was computed: fine arts, middle category, 3.5 with sd 12 printed, 5.9 with sd 11 as given, 3.5 with sd 12 as 0	yes, in the second part
+11	classifier	covariance	exponentiated quadratic, one length scale (covSEiso)	the simplest reading of the name; the article states no length scales	yes, in the second part
+12	classifier	hyperparameters	the lowest negative log marginal likelihood over 8 starting values	usual practice with GPML; the article does not say how they were set	yes, in the second part
+13	classifier	mean, likelihood, inference	zero mean, logistic, Expectation Propagation	article, page 264	-
+14	classifier	probability	averaged over the latent function	P(z|X,D), article, page 265	yes, in the second part
+15	classifier	GPML version	3.2 (15 January 2013)	the current one when the working paper came out (September 2013)	no, expected
+16	classifier	alternatives, fixed before any result	(a) one length scale per variable (covSEard); (b) variables standardised; (c) levels as given, Not Relevant not set to 0	at most three, as planned; reported, never adopted	-
+17	classifier	Table 2	100 random halves, 35 and 35, hyperparameters fitted on each training half, seed 276	article, page 264	no

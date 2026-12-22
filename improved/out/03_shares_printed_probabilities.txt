@@ -1,0 +1,6 @@
+total 143.0682 million | the 702 138.4114 (printed 138.44) | not among the 702 4.6568 (printed 4.628), 3.3 percent
+detailed occupations not among the 702: 48, of them 'all other' titles: 44
+default                      high 47.12  medium 19.61  low 33.27
+not strict                   high 47.37  medium 18.91  low 33.72
+all employment               high 45.59  medium 18.97  low 32.18
+all employment, not strict   high 45.83  medium 18.29  low 32.63

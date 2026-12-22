@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+gpml*/
+improved/inputs/*.pdf
+improved/inputs/onet/
+improved/inputs/bls/
+improved/inputs/gpml/
+improved/out/appendix_a.csv
+improved/out/main_side_by_side.csv

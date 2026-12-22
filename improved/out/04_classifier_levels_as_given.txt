@@ -1,0 +1,14 @@
+
+
+executing gpml startup script...
+occupations 702, labelled 1: 37, labelled 0: 33
+as_given: negative log marginal likelihood 33.4151, log hyperparameters [4.5643 1.9879]
+   33.4151    4.5643    1.9879
+   33.4151    4.5641    1.9873
+   33.4151    4.5659    1.9897
+   33.4151    4.5622    1.9853
+   33.4151    4.5638    1.9870
+   33.4151    4.5641    1.9870
+   33.4151    4.5647    1.9882
+   33.4151    4.5664    1.9904
+

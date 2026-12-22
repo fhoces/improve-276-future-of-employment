@@ -1,0 +1,12 @@
+Appendix A, second reading: 702 rows, 0 differences from out/appendix_a.csv
+footnote 20, printed 138.44 and 4.628: as built 138.4114 and 4.6568; with 53-7199 (29.8) 138.4412 and 4.6270; with it and without hunters and trappers (0.6) 138.4406 and 4.6276
+shares high, medium, low | the same after rounding each probability to two decimals, as most are printed
+main                                 42.48 23.11 34.41 | 42.48 24.87 32.65
+(a) one length scale per variable    48.63 17.99 33.38 | 47.43 19.22 33.34
+(a) with O*NET levels as given       49.92 16.70 33.38 | 48.73 17.93 33.34
+(a) with three variables only        48.63 17.99 33.38 | 47.43 19.22 33.34
+three variables (cramped work space, originality, assisting and caring) against all nine: largest difference 0.0004
+length scales of (a), in points of the 0 to 100 scale, order of Table 1: 19851 19455 137 16 8362 14467 11620 15626 83
+main number less the printed probabilities: -4.64 points = +6.77 -11.41; largest: Retail salespersons 0.57 against 0.92 (-3.1); Janitors and cleaners, except maids and housekeeping cleaners 0.96 against 0.66 (+1.7); Stock clerks and order fillers 0.94 against 0.64 (+1.3); Heavy and tractor-trailer truck drivers 0.67 against 0.79 (-1.2); Sales representatives, wholesale and manufacturing, except technical and scientific products 0.47 against 0.85 (-1.0)
+Table 2, one length scale: AUC 0.8864 (standard error 0.0053), log-likelihood per half -17.77, halves run 100
+Table 2, one length scale per variable: AUC 0.8876 (standard error 0.0056), log-likelihood per half -18.33, halves run 100

@@ -1,0 +1,9 @@
+file	address	what	use	bytes	sha256	date
+276-tfsc-2017-article.pdf	https://www.robots.ox.ac.uk/~mosb/publications_code/ (link "PDF" of the article)	the article, publisher's PDF; Appendix A is read from it	read	1148144	310b8bf548388f7ff87a953acc4bad35b6eaf13771ea6d02c66e7c9df468996c	2026-11-19
+bls-ep-2010-20.zip	https://www.bls.gov/emp/projections-archive/2010-20.zip (the site refuses scripts: download it in a browser)	US Bureau of Labor Statistics, Employment Projections 2010-20: occupation.xlsx (employment by occupation), Matrix.txt, crosswalks	read	2172916	d151a8f30d4e2fc1008aafaf7fd53f00f80ea3360ad0922501533861b0fdd585	2026-12-22
+db_17_0.zip	https://www.onetcenter.org/dl_files/db_17_0.zip	O*NET 17.0 database, July 2012	read	10626816	45a841ba4c45041573c2032e123687317422e164d7669e13341a7e3f40f736fa	2026-12-22
+gpml-matlab-v3.2-2013-01-15.zip	http://gaussianprocess.org/gpml/code/matlab/release/gpml-matlab-v3.2-2013-01-15.zip	GPML toolbox 3.2 (Rasmussen and Nickisch), FreeBSD License	read	757966	b1ba2a4658cbf3ee2d873751522d34bd7eecde14ad2f9f23c30843aeb87f4820	2026-12-22
+db_15_0.zip	https://www.onetcenter.org/dl_files/db_15_0.zip	O*NET 15.0 database	counted only, to settle the release	10216630	7f460ad768adff84109139cd1b54b72721b8c73bad5f154285a477bc9b2673fe	2026-12-22
+db_15_1.zip	https://www.onetcenter.org/dl_files/db_15_1.zip	O*NET 15.1 database	counted only, to settle the release	10050285	21a8905e1f720b16e9d9655f2346dcc228602f7645bc00d467bd3bed055562ca	2026-12-22
+db_16_0.zip	https://www.onetcenter.org/dl_files/db_16_0.zip	O*NET 16.0 database	counted only, to settle the release	10250668	f486a1d2246c5540cb22523c0b625df823bf895ade2ab0decc29ec19bf68cd3a	2026-12-22
+db_18_0.zip	https://www.onetcenter.org/dl_files/db_18_0.zip	O*NET 18.0 database	counted only, to settle the release	10784439	79c775c789c834f3aeadc6f124dea2cf0289774bf5990b03b831e266e2d4b149	2026-12-22

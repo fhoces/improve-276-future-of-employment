@@ -1,0 +1,12 @@
+what	printed	where	rule
+high risk share of employment, percent	47	page 265; Fig. 3, page 267	rounds to 47 (main number)
+medium, percent	19	Fig. 3, page 267	rounds to 19
+low, percent	33	Fig. 3, page 267	rounds to 33
+employment of the 702 occupations, million	138.44	footnote 20, page 263	printed digits
+employment left out, million	4.628	footnote 20, page 263	printed digits
+occupations with O*NET data	903	page 262	equal
+occupations	702	page 263	equal
+Table 2, exponentiated quadratic: AUC, log-likelihood	0.894, -163.3	page 265	side by side
+Table 2, rational quadratic	0.893, -163.7	page 265	side by side
+Table 2, linear	0.827, -205.0	page 265	side by side
+702 probabilities	Appendix A	pages 269 to 278	side by side

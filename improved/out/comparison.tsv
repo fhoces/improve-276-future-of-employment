@@ -1,0 +1,17 @@
+measure	main	ard	standardised	as_given
+high	42.48	48.63	44.32	41.95
+medium	23.11	17.99	21.19	23.73
+low	34.41	33.38	34.49	34.32
+high_over_all_employment	41.10	47.05	42.88	40.58
+rounds_to_47	no	no	no	no
+within_4_percent	no	yes	no	no
+rank_correlation	0.840	0.996	0.864	0.843
+correlation	0.867	0.995	0.894	0.867
+mean_abs_difference	0.137	0.021	0.120	0.138
+largest_difference	0.603	0.473	0.583	0.579
+largest_at	49-9063 Musical instrument repairers and tuners: 0.307 against 0.91	43-4031 Court, municipal, and license clerks: 0.933 against 0.46	13-1023 Purchasing agents, except wholesale, retail, and farm products: 0.187 against 0.77	45-2041 Graders and sorters, agricultural products: 0.989 against 0.41
+occupations_in_another_category	193	24	177	193
+employment_in_another_category_percent	26.4	2.4	22.6	27.3
+moved_into_high	35	9	37	36
+moved_out_of_high	89	1	76	89
+low_high_swaps	2	0	3	4
