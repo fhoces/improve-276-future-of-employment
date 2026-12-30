@@ -41,3 +41,5 @@ with the four files above:
 It takes about ten minutes, most of it for the article's Table 2. The script stops with one line naming any file that is missing.
 The diagnostics of the second check come after it (about ten minutes more): `test/second_check.m`, then `test/second_check.py`. The
 command is at the top of each.
+
+**30 December 2026.** The mark "form chosen after the miss" was dropped: under the census project's match rule since 29 December 2026 (within 10 percent of the printed number, same direction) the form fixed before the run matches on its own, and the level, 5 of 6, rests on it. The form found afterwards stays on record as a diagnostic. See the note of 30 December 2026 in the report.

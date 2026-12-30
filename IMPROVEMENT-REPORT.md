@@ -6,7 +6,7 @@
 | Authors | Carl Benedikt Frey and Michael A. Osborne, 2017 |
 | Version used | Technological Forecasting and Social Change 114, pages 254 to 280, https://doi.org/10.1016/j.techfore.2016.08.019 |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 5 of 6, since 29 December 2026 under the project lead's ruling on forms found after a miss (note of 29 December 2026 below); first filed at 5 by the ruling of 22 December 2026 (section 1). Marks: "our code", "the 70 hand labels taken as printed", "classifier settings chosen by us", "match under a variant found after the default missed", "form chosen after the miss" |
+| Census score after | 5 of 6: under the 10 percent match rule the default settings, fixed before the run, match (42.5 against 47; notes of 29 and 30 December 2026 below); first filed at 5 by the ruling of 22 December 2026 (section 1). Marks: "our code", "the 70 hand labels taken as printed", "classifier settings chosen by us" |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 20 November 2026) and Claude Opus 5.6 (code, checks, report), under the census project's improvement protocol. A second Claude Opus 5.6 agent checked it on 22 December 2026 |
 | Cost | 7.46 dollars at API list prices: 4.15 for the code and its checks and 3.31 for the second check |
@@ -256,3 +256,7 @@ the top of each. Their results are in `out/second_check.txt`.
 ## Note of 29 December 2026: the 10 percent match rule
 
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
+
+## Note of 30 December 2026: the mark "form chosen after the miss" dropped
+
+On 30 December 2026 the project lead dropped the mark "form chosen after the miss" for this study. Under the census project's match rule in force since 29 December 2026 (within 10 percent of the printed number, same direction; rules stated earlier in this file are those of their date) the form fixed before the run matches on its own: the default settings give 42.5 percent against the printed 47, 9.6 percent below. The level rests on that form. The variant with one length scale for each variable and probabilities rounded as printed (47.4), found after the earlier miss, stays on record as a diagnostic. The level, 5 of 6, does not change.
