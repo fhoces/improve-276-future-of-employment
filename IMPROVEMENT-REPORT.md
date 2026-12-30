@@ -5,8 +5,8 @@
 | Study | The future of employment: How susceptible are jobs to computerisation? |
 | Authors | Carl Benedikt Frey and Michael A. Osborne, 2017 |
 | Version used | Technological Forecasting and Social Change 114, pages 254 to 280, https://doi.org/10.1016/j.techfore.2016.08.019 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 6 of 7, by the ruling of the project lead of 22 December 2026 (section 1). Marks: "our code", "the 70 hand labels taken as printed", "classifier settings chosen by us", "match under a variant found after the default missed" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 5 of 6, by the ruling of the project lead of 22 December 2026 (section 1). Marks: "our code", "the 70 hand labels taken as printed", "classifier settings chosen by us", "match under a variant found after the default missed" |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 20 November 2026) and Claude Opus 5.6 (code, checks, report), under the census project's improvement protocol. A second Claude Opus 5.6 agent checked it on 22 December 2026 |
 | Cost | 7.46 dollars at API list prices: 4.15 for the code and its checks and 3.31 for the second check |
@@ -21,7 +21,7 @@ The default settings use one length scale for all nine variables, the simplest r
 setting open: on page 264 it names only "the exponentiated quadratic (squared exponential)" covariance, and it gives no length
 scale and no way of setting one. The variant uses one length scale per variable, which the text allows.
 
-**Ruling.** The project lead ruled on 22 December 2026 that this study scores 6 of 7. The reason: the whole chain runs from
+**Ruling.** The project lead ruled on 22 December 2026 that this study scores 5 of 6. The reason: the whole chain runs from
 public data; the default settings miss (42.5 percent against 47); and a variant that the text of the article allows gives 48.6,
 within 4 percent of 47. The score is a match under that variant. Because the variant was adopted after the default missed, the
 score carries the mark "match under a variant found after the default missed", and with it "classifier settings chosen by us".

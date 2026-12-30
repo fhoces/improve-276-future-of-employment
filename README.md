@@ -9,7 +9,7 @@ code and no data files. The census project wrote code for the whole chain behind
 employment at high risk of computerisation (47 percent in print): nine public O*NET variables, a Gaussian process classifier trained on
 the 70 printed hand labels, and public employment for 2010. The default settings give 42.5 percent and miss. A variant with one length
 scale per variable, which the article's text allows, gives 48.6, within 4 percent of 47. The project lead ruled on 22 December 2026
-that the study scores 6 of 7 on the census scale (a match under a variant found after the default missed). Everything is in
+that the study scores 5 of 6 on the census scale (a match under a variant found after the default missed). Everything is in
 `improved/`. It holds none of the authors' materials, no copy of the article and no input data. It also leaves out the two outputs
 that repeat the article's Appendix A row by row.
 
