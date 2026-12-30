@@ -8,8 +8,11 @@ This repository holds one improvement made by the census of quantitative analyse
 code and no data files. The census project wrote code for the whole chain behind the article's headline number, the share of US
 employment at high risk of computerisation (47 percent in print): nine public O*NET variables, a Gaussian process classifier trained on
 the 70 printed hand labels, and public employment for 2010. The default settings give 42.5 percent and miss. A variant with one length
-scale per variable, which the article's text allows, gives 48.6, within 4 percent of 47. The project lead ruled on 22 December 2026
-that the study scores 5 of 6 on the census scale (a match under a variant found after the default missed). Everything is in
+scale per variable, which the article's text allows, gives 48.6, within 4 percent of 47 but not at the printed digits. The study
+scores 5 of 6 on the census scale: on 29 December 2026 the full match rule replaced the ruling of 22 December 2026, and the level rests
+on the project lead's ruling on forms found after a miss. The same variant with each probability rounded to two decimals, as the article
+prints them, gives 47.4, 19.2 and 33.3 percent at high, medium and low risk (printed 47, 19 and 33); see the note of 29 December 2026
+in the report. Everything is in
 `improved/`. It holds none of the authors' materials, no copy of the article and no input data. It also leaves out the two outputs
 that repeat the article's Appendix A row by row.
 

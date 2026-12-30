@@ -6,10 +6,26 @@
 | Authors | Carl Benedikt Frey and Michael A. Osborne, 2017 |
 | Version used | Technological Forecasting and Social Change 114, pages 254 to 280, https://doi.org/10.1016/j.techfore.2016.08.019 |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 5 of 6, by the ruling of the project lead of 22 December 2026 (section 1). Marks: "our code", "the 70 hand labels taken as printed", "classifier settings chosen by us", "match under a variant found after the default missed" |
+| Census score after | 5 of 6, since 29 December 2026 under the project lead's ruling on forms found after a miss (note of 29 December 2026 below); first filed at 5 by the ruling of 22 December 2026 (section 1). Marks: "our code", "the 70 hand labels taken as printed", "classifier settings chosen by us", "match under a variant found after the default missed", "form chosen after the miss" |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 20 November 2026) and Claude Opus 5.6 (code, checks, report), under the census project's improvement protocol. A second Claude Opus 5.6 agent checked it on 22 December 2026 |
 | Cost | 7.46 dollars at API list prices: 4.15 for the code and its checks and 3.31 for the second check |
+
+## Note of 29 December 2026: the level under the full match rule
+
+On 29 December 2026 the project lead ruled that every improvement is scored by the full match rule of the census project: within
+4 percent of the printed number in the same direction, and, when the printed number has one or two digits, it must also round to the
+printed digits. The variant's 48.6 is within 4 percent of 47 but rounds to 49, so on its own it is now a miss, and the ruling of
+22 December 2026 (section 1) no longer decides the level.
+
+The level stays at 5 under another ruling of the project lead (25 December 2026): a form of the model found after a miss that gives the
+printed main numbers raises the level from 4 to 5, with the mark "form chosen after the miss". Here that form is variant (a) with each
+probability rounded to two decimals, as the article prints its own probabilities, and the cut-offs fixed before the run (strict). It
+gives 47.43, 19.22 and 33.34 percent of employment at high, medium and low risk, against 47, 19 and 33 in print: each within 4 percent
+and each rounding to the printed digits. This form was first computed by the agent that built the code, as a diagnostic (section 4),
+and again by the census project on 29 December 2026 with the new script `improved/code/06_printed_precision.py`, which now runs at the
+end of `run_all.sh` and writes `improved/out/shares_ard_two_decimals.csv`. With cut-offs that are not strict the same form gives 48.81,
+which does not round to 47. The frozen default (42.5) and the variant as computed (48.6) stay on record as misses.
 
 ## 1. Summary
 The authors describe their method but published no code and no data files. This work adds code for the whole chain: nine

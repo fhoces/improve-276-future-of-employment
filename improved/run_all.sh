@@ -22,6 +22,7 @@ need "$out/probabilities_main.csv"
 $OC --norc "$here/code/04_classifier.m" "$gpml" "$out/features_levels_as_given.csv" "$out/appendix_a.csv" "$out" predict as_given 2>&1 | quiet | tee "$out/04_classifier_levels_as_given.txt"
 need "$out/probabilities_as_given.csv"
 $PY 05_compare.py "$bls" "$out/appendix_a.csv" "$out"
+$PY 06_printed_precision.py "$bls" "$out/appendix_a.csv" "$out/probabilities_ard.csv" "$out/shares_ard_two_decimals.csv"
 $PY "$here/test/second_route.py" "$onet" "$bls" "$out/appendix_a.csv" "$out" | tee "$out/second_route.txt"
 $OC --norc "$here/code/04_classifier.m" "$gpml" "$out/features.csv" "$out/appendix_a.csv" "$out" table2 2>&1 | quiet
 need "$out/table2.csv"

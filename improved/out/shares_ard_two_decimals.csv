@@ -1,0 +1,5 @@
+probabilities,cut_offs,high,medium,low
+variant (a) as computed,strict,48.6304,17.9886,33.3810
+variant (a) as computed,not strict,48.6304,17.9886,33.3810
+variant (a) rounded to two decimals,strict,47.4350,19.2220,33.3430
+variant (a) rounded to two decimals,not strict,48.8099,17.5094,33.6807
